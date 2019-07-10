@@ -5,6 +5,13 @@ Si desea acelerar el procesamiento de sus transformaciones, considere configurar
 Aquí hay dos tipos:
 1. **Static Carte cluster**: tiene un esquema fijo que especifica un nodo maestro y dos o más nodos esclavos. En un clúster estático, especifica los nodos en un clúster en tiempo de diseño, antes de ejecutar la transformación o el trabajo.
 
+2. **Dynamic Carte Cluster**: 
+
 ## Singel Node (Trabajo en remoto)
+Lo que vamos hacer es ir a la carpeta donde tenemos data-integration en los servidores y lanzamos el servidor.
+
+```bash
+./carte.sh 127.0.0.1 8081 o nohup sh carte.sh localhost 8081 > carte.err.log &
+```
 
 ## Cluster de tres nodos
