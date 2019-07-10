@@ -14,4 +14,39 @@ Lo que vamos hacer es ir a la carpeta donde tenemos data-integration en los serv
 ./carte.sh 127.0.0.1 8081 o nohup sh carte.sh localhost 8081 > carte.err.log &
 ```
 
+Para ver que esta funcionando tenermos una URL *http://localhost:8091/kettle/status/*  , tambien posee una api.
 ## Cluster de tres nodos
+
+Realizamos los mismos pasos de ir a la carpeta donde esta del data-integration y lanzamos el servidor, pero esta vez tendremos la configuraciòn en un fichero xml, este fichero va a tener varias partes una para los esclavo o esclavos otro para la parte del maestro y configuraciòn.
+
+Para especificar en qué nombre de host, interfaz o puerto se ejecuta el servidor Carte slave, debe especificar un elemento servidor de esclavo:
+
+``` xml
+<slaveserver>
+  <name>slave server name</name>
+  <hostname>hostname</hostname>
+  <port>port-number</port>
+</slaveserver>
+```
+Para la parte del maestro
+
+``` xml
+<slaveserver>
+  <name>slave server name</name>
+  <hostname>hostname</hostname>
+  <port>port-number</port>
+</slaveserver>
+```
+``` xml
+<slave_config>
+<!-- on a master server, the slaveserver node contains information about this Carte instance -->
+    <slaveserver>
+        <name>Master</name>
+        <hostname>yourhostname</hostname>
+        <port>9001</port>
+        <username>cluster</username>
+        <password>cluster</password>
+        <master>Y</master>
+    </slaveserver>
+</slave_config>
+``` 
