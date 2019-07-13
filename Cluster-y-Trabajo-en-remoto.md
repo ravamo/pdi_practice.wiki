@@ -63,5 +63,22 @@ Configuracion
 ```
 Una vez hemos generado el fichero de configuraciòn lanzamos el carte 
 ```bash
-./carte.sh nombre_fichero.xml
+./carte.sh [nombre_fichero.xml o configuration.xml]
 ```
+
+
+## Configuración de PDI para lanzar trabajo en remoto
+1. Creamos una tranaformaciòn sencilla en este ejemplo he usado la que se vio  en el primer dia.
+2. Despues creamos una instancia del *Slave server*:
+
+   1. Le he llamado cluster
+   2. Ip la que se ha usado en la llamada en este caso **localhost**
+   3. Puerto el que se ha usado en la llamada en este caso **8081**
+   4. Username y Password : cluster / cluster
+
+3. Run Configuration creamos una nueva configuraciòn para que sea en remoto.
+
+Una vez que hemos hecho esto podemos lanzar una trabajo y seleccionar si queremos lanzar en local o en remoto y a que cluster. Si decidimos que sea en remoto nos creara una nueva pestaña que se llama **Slave Server**
+
+### Carte con webspoon
+[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/__5meQPAVT0/0.jpg)](https://www.youtube.com/watch?v=__5meQPAVT0)
