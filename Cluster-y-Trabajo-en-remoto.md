@@ -5,7 +5,10 @@ Si desea acelerar el procesamiento de sus transformaciones, considere configurar
 Aquí hay dos tipos:
 1. **Static Carte cluster**: tiene un esquema fijo que especifica un nodo maestro y dos o más nodos esclavos. En un clúster estático, especifica los nodos en un clúster en tiempo de diseño, antes de ejecutar la transformación o el trabajo.
 
-2. **Dynamic Carte Cluster**: 
+2. **Dynamic Carte Cluster**: Este procedimiento solo es necesario para los escenarios de clústeres dinámicos en los que un servidor Carte controlará varias instancias de Carte esclavos.
+
+Las siguientes instrucciones explican cómo crear archivos carte-master-config.xml y carte-slave-config.xml.
+Puede cambiar el nombre de estos archivos si lo desea, pero debe especificar el contenido de los archivos según las instrucciones.
 
 ## Singel Node (Trabajo en remoto)
 Lo que vamos hacer es ir a la carpeta donde tenemos data-integration en los servidores y lanzamos el servidor.
@@ -50,3 +53,15 @@ Para la parte del maestro
     </slaveserver>
 </slave_config>
 ``` 
+Configuracion 
+``` xml
+<slave_config>
+  <max_log_lines>0</max_log_lines>
+  <max_log_timeout_minutes>0</max_log_timeout_minutes>
+  <object_timeout_minutes>0</object_timeout_minutes>
+</slave_config>
+```
+Una vez hemos generado el fichero de configuraciòn lanzamos el carte 
+```bash
+./carte.sh nombre_fichero.xml
+```
