@@ -69,6 +69,7 @@ Una vez hemos generado el fichero de configuraciòn lanzamos el carte
 
 ## Configuración de PDI para lanzar trabajo en remoto
 1. Creamos una tranaformaciòn sencilla en este ejemplo he usado la que se vio  en el primer dia.
+![ETL](https://github.com/ravamo/pdi_practice/blob/days/doc/img/2019-07-13%2020.27.58.gif)
 2. Despues creamos una instancia del *Slave server*:
 
    1. Le he llamado cluster
@@ -76,9 +77,20 @@ Una vez hemos generado el fichero de configuraciòn lanzamos el carte
    3. Puerto el que se ha usado en la llamada en este caso **8081**
    4. Username y Password : cluster / cluster
 
+![Slave server](https://github.com/ravamo/pdi_practice/blob/days/doc/img/2019-07-13%2020.47.07.gif)
+![Slave server Config ](https://github.com/ravamo/pdi_practice/blob/days/doc/img/ServerSlave.png)
+
 3. Run Configuration creamos una nueva configuraciòn para que sea en remoto.
+
+![Cluster Run](https://github.com/ravamo/pdi_practice/blob/days/doc/img/2019-07-13%2021.08.55.gif)
+![Configuracion img ](https://github.com/ravamo/pdi_practice/blob/days/doc/img/Configuracion.png)
+
 
 Una vez que hemos hecho esto podemos lanzar una trabajo y seleccionar si queremos lanzar en local o en remoto y a que cluster. Si decidimos que sea en remoto nos creara una nueva pestaña que se llama **Slave Server**
 
+![Cluster](https://github.com/ravamo/pdi_practice/blob/days/doc/img/2019-07-13%2020.51.38.gif)
+
+Podemos ver las ejecuciones .
+![Cluster](https://github.com/ravamo/pdi_practice/blob/days/doc/img/2019-07-13%2021.09.54.gif)
 ### Carte con webspoon
 [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/__5meQPAVT0/0.jpg)](https://www.youtube.com/watch?v=__5meQPAVT0)
