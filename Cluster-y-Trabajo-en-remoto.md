@@ -10,6 +10,15 @@ Aquí hay dos tipos:
 Las siguientes instrucciones explican cómo crear archivos carte-master-config.xml y carte-slave-config.xml.
 Puede cambiar el nombre de estos archivos si lo desea, pero debe especificar el contenido de los archivos según las instrucciones.
 
+## Cambiar el password de carte
+Para cambiar el password de carte tenemos que ejecutar
+```bash
+sh encr.sh -carte yourpassword
+```
+Despues vamos al fichero y cambiamos el string por el nuevo que hemos generado
+```bash
+vi ./pwd/kettle.pwd
+```
 ## Singel Node (Trabajo en remoto)
 Lo que vamos hacer es ir a la carpeta donde tenemos data-integration en los servidores y lanzamos el servidor.
 
