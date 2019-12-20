@@ -111,3 +111,26 @@ Podemos ver las ejecuciones .
 ![Cluster](https://github.com/ravamo/pdi_practice/blob/days/doc/img/2019-07-13%2021.09.54.gif)
 ### Carte con webspoon
 [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/__5meQPAVT0/0.jpg)](https://www.youtube.com/watch?v=__5meQPAVT0)
+
+# Poner Carte como servicio del sistema
+Una de las cosas que hago cuando tengo un "agente" de carte en una maquina fisica es ponerlo como servicio del sistema mediante systemd (esto solo es para linux)
+```bash
+[Unit]
+Description=PDI Carte service
+
+[Service]
+Type=simple
+User=user
+WorkingDirectory=/opt/data-integration
+ExecStart=/opt/data-integration/carte.sk 127.0.0.1 8081 -p cluster -u cluster
+ExecStop=/opt/data-integration/carte.sh 127.0.0.1 8081 -s -p cluster -u cluster
+
+Restart=always
+RestartSec=10
+StandardOutput=file:/var/log/carte.out.log
+StandardError=file:/var/log/carte.err.txt
+
+
+[Install]
+WantedBy=multi-user.target
+```
