@@ -8,7 +8,7 @@ CATALINA_OPTS="-Dcom.sun.management.jmxremote -Dcom.sun.management.jmxremote.por
 \ -Dcom.sun.management.jmxremote.ssl=false -Dcom.sun.management.jmxremote.authenticate=false
 ```
 Una vez hecho esto podemos ver los resultados mediante jconsole o grafana.
-
+![jconsole](https://github.com/ravamo/pdi_practice/blob/master/doc/img/captura-de-pantalla-2019-09-12-a-las-13.08.37.png)
 ## Configuración de Variables:
 Hay algunas variables que normalmente cambio en los entornos
 * **KETTLE_MAX_LOG_SIZE_IN_LINES:** que establece el número máximo de líneas de registro que Kettle mantiene internamente. Establecer esto en 0 (el valor predeterminado) obliga a PDI a mantener todas las filas.
